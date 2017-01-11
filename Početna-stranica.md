@@ -1,0 +1,5 @@
+![](https://github.com/foivz/r16009/blob/master/Logo%20MIB.png)
+
+# myApartment - O čemu je riječ?
+
+Aplikacija myApartment alat je koji olakšava svakodnevnu evidenciju gostiju i stanja u apartmanima. Namijenjen je vlasnicima apartmana te im omogućuje lakši, brži i pregledniji uvid u podatke koji ih zanimaju. Popisi apartmana, gostiju, dodatnih usluga, rezervacija, računa i ostalih detalja ovom aplikacijom neće biti razbacani već će sve imati svoje mjesto. Aplikacija je specijalizirana za sustav koji broji svega 4 apartmana, a ukoliko je poželjno proširenje, isto je i izvedivo. Vlasnik apartmana moći će u bilo kojem trenutku vidjeti stanje pojedinog apartmana ili rezervacije te neće trebati brinuti o tome da li je negdje slučajno došlo do kolizije u posjetima pojedinog apartmana od strane gosta odnosno gostiju.
